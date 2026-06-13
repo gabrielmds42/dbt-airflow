@@ -1,0 +1,30 @@
+
+version: 2
+
+sources:
+  - name: postgres
+    schema: public
+    tables:
+      - name: commodities
+        description: "Tabela que contem dados historicos de commodities"
+        columns:
+          - name: Date
+            description: "Data da cotacao"
+          - name: Close
+            description: "Preço de fechamento"
+          - name: simbolo
+            description: "Simbolo da commodity"
+
+
+      - name: movimentacao_commodities
+        description: "Tabela que contem dados historicos de commodities"
+        columns:
+          - name: date
+            description: "Data da cotacao"
+          - name: symbol
+            description: "Simbolo da commodity"
+          - name: action
+            description: "Tipo de movimentacao (compra ou venda)"
+          - name: quantity
+            description: "Quantidade de commodities movimentadas"
+          
